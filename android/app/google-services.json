@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690876462918",
+    "project_id": "crmproject-a2af0",
+    "storage_bucket": "crmproject-a2af0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690876462918:android:32359d6fe7338ad4e5d747",
+        "android_client_info": {
+          "package_name": "com.example.crm_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE1029sKXqlAQIHM-PSVKgeJKRBZeHVWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
