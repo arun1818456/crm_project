@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "690876462918",
-    "project_id": "crmproject-a2af0",
-    "storage_bucket": "crmproject-a2af0.appspot.com"
+    "project_number": "1016664739867",
+    "project_id": "crm-project-e6f41",
+    "storage_bucket": "crm-project-e6f41.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:690876462918:android:32359d6fe7338ad4e5d747",
+        "mobilesdk_app_id": "1:1016664739867:android:526454fdb819410ffee8be",
         "android_client_info": {
           "package_name": "com.example.crm_project"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDE1029sKXqlAQIHM-PSVKgeJKRBZeHVWU"
+          "current_key": "AIzaSyCJGazIudTQIr7lXSQuWAfb0RdeBBreQlY"
         }
       ],
       "services": {

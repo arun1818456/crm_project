@@ -24,7 +24,7 @@ initApp() async {
 }
 
 Future<void> _firebaseMessagingBackgroundHandle(RemoteMessage message)async {
-  await Firebase.initializeApp();
+  // await Firebase.initializeApp();
 
 }
 Future<void> handleInitialFireBaseBackendData() async {

@@ -51,13 +51,12 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDE1029sKXqlAQIHM-PSVKgeJKRBZeHVWU',
-    appId: '1:690876462918:android:32359d6fe7338ad4e5d747',
-    messagingSenderId: '690876462918',
-    projectId: 'crmproject-a2af0',
-    storageBucket: 'crmproject-a2af0.appspot.com',
+    apiKey: 'AIzaSyCJGazIudTQIr7lXSQuWAfb0RdeBBreQlY',
+    appId: '1:1016664739867:android:526454fdb819410ffee8be',
+    messagingSenderId: '1016664739867',
+    projectId: 'crm-project-e6f41',
+    storageBucket: 'crm-project-e6f41.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyBR0hfEoDPXn17WFAHB8BBLT3o6iwgZrlw',
     appId: '1:690876462918:ios:ab6820657ad82430e5d747',
